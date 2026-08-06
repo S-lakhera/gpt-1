@@ -94,7 +94,6 @@ export function useAuth() {
                 }
             })()
         }
-
         return bootstrapPromise
     }, [ authState.initialized, authState.isAuthenticated, dispatch ])
 
