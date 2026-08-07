@@ -5,14 +5,7 @@ import { getConversationTitle, getStream } from "../service/ai.service";
 import { conversationDao } from "../dao/conversation.dao";
 import { messageDao } from "../dao/message.dao";
 
-/**
- * POST /api/v1/chat/conversation
- * 
- * req.body = { 
- *     message: string,
- *     conversationId?: string
- * }  
- */
+
 export const chatController = asyncHandler(async (req: Request<{}, {}, RequestMessage>, res: Response): Promise<void> => {
 
     let { message, conversationId } = req.body;
